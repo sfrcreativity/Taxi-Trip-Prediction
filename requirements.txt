@@ -1,0 +1,8 @@
+streamlit
+streamlit-folium
+folium
+geopy
+pydeck
+pandas
+scikit-learn
+numpy
